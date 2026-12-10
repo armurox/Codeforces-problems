@@ -29,5 +29,3 @@ def is_prime(n):
 
 if __name__ == '__main__':
     main()
-
-
